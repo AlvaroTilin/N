@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Dannita:\n\nTe mando esta pagina para que puedas visitarla cuando quieras cada dia te pondre algo nuevo por si le echas un vistaso.\n\nLa verdad es que me interesas y espero que podamos salir mas y conocernos\n\nMe cuesta ser algo romantico pero creo que vale la pena serlo contigo.`;  } else {
+    text = `Dannita:\n\nHola.\n\nBonito dia.\n\n5`;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
