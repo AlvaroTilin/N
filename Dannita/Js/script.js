@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Dannita:\n\nFeliz cumpleaños espero que tengas un bonito dia y disfrutes, quiero decirte que me caes muy bien y que me ubiera gustado estar contigo en este dia, que cumplas muchos años mas te quiero mucho y considero que eres una personita buena y bueno podria escribirte todas tus virtudes pero creo que no cabrian en la pagina\n\n Ya te gusto o neh? `;  } else {
+    text = `Dannita:\n\nFeliz cumpleaños espero que tengas un bonito dia y disfrutes, quiero decirte que me caes muy bien y que me ubiera gustado estar contigo en este dia, que cumplas muchos años mas te quiero mucho y considero que eres una personita con muchas cosas bonitas y bueno podria escribirte todas tus virtudes pero creo que no cabrian en la pagina\n\n pongamos las cosas que me gustan de ti:\n\n Tus ojos, tu sonrisa, tu risa, tu voz, como te medio enojas segun tu jaja, cuando me agarras mi brazo, tu hermoso cabello, tus bonitos ojos, tus lindos chachetitos, me gusta cuando me mandas fotos de ti o de lo que haces, tu sentido del humor, tu siendo española, cuando me cuentas algo que te gusta, amo cada cosa que me cuentes sea minima, que seas de acapulco, lo tierna que eres, y bueno me gusta poderte conocer un poquito mas cada dia, ya mero te intereso o me esforzo un poquito mas?? `;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
