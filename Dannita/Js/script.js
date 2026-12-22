@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Dannita:\n\nHola que tal, espero que hayas tenido un bonito dia\n\n Hoy te veias muy bien, claro en mis pensamientos `;  } else {
+    text = `Dannita:\n\nFeliz cumpleaños espero que tengas un bonito dia y disfrutes, quiero decirte que me caes muy bien y que me ubiera gustado estar contigo en este dia, que cumplas muchos años mas te quiero mucho y considero que eres una personita buena y bueno podria escribirte todas tus virtudes pero creo que no cabrian en la pagina\n\n Ya te gusto o neh? `;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
